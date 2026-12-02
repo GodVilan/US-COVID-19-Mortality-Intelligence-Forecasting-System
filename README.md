@@ -2,7 +2,7 @@
 
 # 🦠 US COVID-19 Mortality Intelligence & Forecasting System
 
-### Production-grade epidemiological forecasting pipeline with multi-model benchmarking, interactive dashboard, and Docker deployment.
+### Epidemiological forecasting pipeline with multi-model benchmarking, interactive dashboard, and Docker deployment.
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
@@ -105,13 +105,13 @@
 ## ✨ Key Features
 
 - **Live Data Ingestion** — Pulls directly from the Johns Hopkins University COVID-19 time-series repository with optional local caching for reproducibility.
-- **Robust Preprocessing** — Handles wide-to-long reshaping, negative revision clipping, cumulative-to-daily delta conversion, and strict temporal sorting.
+- **Preprocessing** — Handles wide-to-long reshaping, negative revision clipping, cumulative-to-daily delta conversion, and strict temporal sorting.
 - **Multi-Model Benchmarking** — Systematic comparison of SARIMAX, Prophet, and XGBoost under identical evaluation conditions (holdout + rolling CV).
 - **Statistical Rigor** — 5-fold rolling cross-validation ensures performance estimates are not artifacts of a single train/test split.
 - **Confidence Intervals** — 95% CI bands extracted natively from the SARIMAX forecast object for uncertainty quantification.
 - **Residual Diagnostics** — Time-series residual plots and distribution visualization to detect systematic bias or autocorrelation.
-- **Interactive Dashboard** — Production Dash app with KPI cards, comparative model table, historical trend view, and live forecast panel.
-- **Dockerized Deployment** — Environment-agnostic, production-ready container with dynamic port binding.
+- **Interactive Dashboard** — Dash app with KPI cards, comparative model table, historical trend view, and live forecast panel.
+- **Dockerized Deployment** — Containerized app with dynamic port binding.
 
 ---
 
